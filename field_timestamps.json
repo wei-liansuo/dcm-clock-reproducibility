@@ -1,0 +1,40 @@
+{
+  "source": "https://zenodo.org/records/20379242",
+  "archive": "2026_03_04_datasets.zip",
+  "archive_md5": "bace5bae0c8c3f698e67e2e90fff34ba",
+  "range_url": "https://zenodo.org/api/records/20379242/files/2026_03_04_datasets.zip/content",
+  "rows_per_member_cap": 512,
+  "members": {
+    "usv1": {
+      "member": "datasets_2026_03_04/usv1_mote_1_rms_log_2026_03_04-11_09_06.csv",
+      "rows": 512,
+      "byte_range_inclusive": [
+        68805325,
+        70753708
+      ],
+      "source_sha256": "cc46a8afe63e6f7d28f45c8cb62cf731e0347e70ba37dc2fea4a25f3a7f1d329"
+    },
+    "usv2": {
+      "member": "datasets_2026_03_04/usv2_mote_1_rms_log_2026_03_04-11_09_07.csv",
+      "rows": 512,
+      "byte_range_inclusive": [
+        0,
+        2426091
+      ],
+      "source_sha256": "001a53819c21cb641198bdad18f5d64f13aecdd116fddd7e3058ff5edbd00360"
+    },
+    "usv3": {
+      "member": "datasets_2026_03_04/usv3_mote_2_rms_log_2026_03_04-11_09_08.csv",
+      "rows": 512,
+      "byte_range_inclusive": [
+        46629819,
+        49129818
+      ],
+      "source_sha256": "45f6462882a3483d77e13b6734d0e671c97da7c1d9807758356af380685bb8cd"
+    }
+  },
+  "columns": {
+    "ros_timestamp_ns": "CSV timestamp",
+    "mesh_timestamp_ms": "CSV utc_time"
+  }
+}

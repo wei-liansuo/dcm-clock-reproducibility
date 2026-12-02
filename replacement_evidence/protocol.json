@@ -1,0 +1,127 @@
+{
+  "arguments": {
+    "epochs": 22,
+    "train": 80,
+    "validation": 24,
+    "test": 48,
+    "seed": 20261202,
+    "runs": 5,
+    "workers": 5
+  },
+  "settings": {
+    "cycles": 64,
+    "cycle_seconds": 1.0,
+    "clock_noise_s_inverse": 7.5e-15,
+    "sound_speed_m_s": 1500.0,
+    "radial_speed_std_m_s": 0.3,
+    "other_delay_std_us": 10.0,
+    "timestamp_noise_std_us": 5.0,
+    "reception_phi": 0.7,
+    "initial_offset_std_us": 100.0,
+    "initial_fractional_skew_std_ppm": 1.0
+  },
+  "groups": [
+    [
+      "gaussian",
+      0.1,
+      "markov"
+    ],
+    [
+      "gaussian",
+      0.3,
+      "markov"
+    ],
+    [
+      "gaussian",
+      0.5,
+      "markov"
+    ],
+    [
+      "gaussian",
+      0.7,
+      "markov"
+    ],
+    [
+      "stress",
+      0.1,
+      "markov"
+    ],
+    [
+      "stress",
+      0.3,
+      "markov"
+    ],
+    [
+      "stress",
+      0.5,
+      "markov"
+    ],
+    [
+      "stress",
+      0.7,
+      "markov"
+    ],
+    [
+      "stress",
+      0.5,
+      "independent"
+    ],
+    [
+      "stress",
+      0.5,
+      "block32"
+    ]
+  ],
+  "fixed_steps": 20,
+  "draws": 8,
+  "diffusion_steps": 200,
+  "jump": {
+    "probability_per_stress_window": 0.6,
+    "eligible_zero_based_cycles": [
+      16,
+      48
+    ],
+    "sd_us": 250.0
+  },
+  "outlier": {
+    "probability_per_stress_cycle": 0.1,
+    "sd_us": 350.0
+  },
+  "fit_modes": [
+    "full",
+    "no_physics",
+    "single_scale",
+    "single_no_physics",
+    "transformer"
+  ],
+  "thorp_db_km_at_25_khz": 6.10480510125598,
+  "gaussian_audit": {
+    "rts_batch_tested_masks": [
+      "no reception",
+      "full reception",
+      "random reception"
+    ],
+    "max_rts_batch_mean_difference": 7.531752999057062e-13,
+    "max_rts_batch_covariance_difference": 4.18367562815547e-11,
+    "computed_scalar_filtering_bound_us": {
+      "0.1": 35.47951135071708,
+      "0.3": 39.00275575690898,
+      "0.5": 44.27187279632363,
+      "0.7": 53.658903083589145
+    },
+    "printed_scalar_filtering_bound_us": {
+      "0.1": 35.48,
+      "0.3": 39.0,
+      "0.5": 44.27,
+      "0.7": 53.66
+    }
+  },
+  "runtime": {
+    "python": "3.12.10",
+    "numpy": "2.1.1",
+    "torch": "2.11.0+cpu",
+    "torch_threads_per_worker": 1,
+    "device": "cpu",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD"
+  }
+}

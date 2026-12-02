@@ -1,0 +1,54 @@
+{
+  "0.3": {
+    "runs": [
+      {
+        "median_absolute_discrepancy_us": 57.318483020411705,
+        "pearson_r": 0.6400549674790399
+      },
+      {
+        "median_absolute_discrepancy_us": 84.30226757193515,
+        "pearson_r": 0.8458885243056887
+      },
+      {
+        "median_absolute_discrepancy_us": 86.4829750096444,
+        "pearson_r": 0.7610155464241997
+      },
+      {
+        "median_absolute_discrepancy_us": 63.96285538074131,
+        "pearson_r": 0.7700872861049133
+      },
+      {
+        "median_absolute_discrepancy_us": 79.95117936187779,
+        "pearson_r": 0.8582449736486977
+      }
+    ],
+    "mean_run_median_absolute_discrepancy_us": 74.40355206892207,
+    "mean_run_pearson_r": 0.7750582595925078
+  },
+  "0.7": {
+    "runs": [
+      {
+        "median_absolute_discrepancy_us": 82.75187676838644,
+        "pearson_r": 0.42251479586662255
+      },
+      {
+        "median_absolute_discrepancy_us": 81.38264710669011,
+        "pearson_r": 0.6801697823335418
+      },
+      {
+        "median_absolute_discrepancy_us": 86.6467470322886,
+        "pearson_r": 0.5608864773662819
+      },
+      {
+        "median_absolute_discrepancy_us": 104.80158885166057,
+        "pearson_r": 0.3760736159887291
+      },
+      {
+        "median_absolute_discrepancy_us": 95.5904985809249,
+        "pearson_r": 0.4082278663389675
+      }
+    ],
+    "mean_run_median_absolute_discrepancy_us": 90.23467166799011,
+    "mean_run_pearson_r": 0.4895745075788286
+  }
+}
