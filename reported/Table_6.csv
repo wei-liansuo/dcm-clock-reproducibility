@@ -1,0 +1,6 @@
+﻿Conditioner,30% loss,70% loss
+Multi + physics,73.99 ± 6.25,95.45 ± 7.72
+Multi only,81.54 ± 7.26,100.46 ± 10.20
+Single + physics,73.23 ± 3.89,99.56 ± 7.85
+Single only,76.96 ± 7.05,100.44 ± 13.48
+Difference of differences,"-3.81 [-27.50, 19.88]","-4.14 [-17.67, 9.40]"

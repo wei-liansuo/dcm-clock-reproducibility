@@ -1,0 +1,35 @@
+{
+  "url": "https://zenodo.org/api/records/20379242/files/2026_04_20_datasets.zip/content",
+  "citation": "Ingeniarius, Lda, OpenSwarm PoC 3 v1, doi:10.5281/zenodo.20379242, CC BY 4.0",
+  "archive_md5_as_published": "318be1fea519338679a0710b10acf85a",
+  "transformation": "CSV timestamp (ns) and utc_time (ms), first 512 data rows, one-based row index excluding header. No audio or location fields retained.",
+  "members": {
+    "usv1": {
+      "member": "datasets/usv1/usv1_mote_1_rms_log_2026_04_20-15_25_24.csv",
+      "byte_range_inclusive": [
+        37574873,
+        44574872
+      ],
+      "sha256": "6d7fa661897540df50a3f36e3512edf0bc06baa0343dceb17299004b4085fe11",
+      "n_rows": 512
+    },
+    "usv2": {
+      "member": "datasets/usv2/usv2_mote_1_rms_log_2026_04_20-15_25_24.csv",
+      "byte_range_inclusive": [
+        116336722,
+        123336721
+      ],
+      "sha256": "05356138e9b0653517fc885c39fc0e757c45d9da2ab1983d8611568c4f8870fe",
+      "n_rows": 512
+    },
+    "usv3": {
+      "member": "datasets/usv3/usv3_mote_2_rms_log_2026_04_20-15_25_27.csv",
+      "byte_range_inclusive": [
+        230875010,
+        237875009
+      ],
+      "sha256": "f1cc31b1f05c7591a26c14cb77a3a9cb48d4fe51a9787de70de2ea8753be07cc",
+      "n_rows": 512
+    }
+  }
+}

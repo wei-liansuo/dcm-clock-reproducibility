@@ -1,0 +1,4 @@
+﻿Mask,DCM all,Transformer all,RTS all,DCM missing,RTS missing
+Markov,91.43,83.05,71.41,95.32,74.25
+Independent,85.11,79.06,69.28,87.67,70.94
+32-cycle outage,115.89,96.19,84.01,138.76,102.59

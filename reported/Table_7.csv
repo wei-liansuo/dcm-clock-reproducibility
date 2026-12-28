@@ -1,0 +1,5 @@
+﻿Case,Loss,Adaptive calls,Fixed calls,Adaptive RMSE (µs),Fixed RMSE (µs),Adaptive minus fixed [exploratory 95% interval] (µs)
+Gaussian,30%,28.0,28.0,50.52,50.73,"-0.21 [-0.64, 0.22]"
+Gaussian,70%,23.6,23.6,64.01,63.72,"+0.29 [-0.47, 1.05]"
+Stress,30%,34.8,34.6,76.53,76.41,"+0.13 [-0.31, 0.57]"
+Stress,70%,30.3,30.2,95.66,95.93,"-0.27 [-1.03, 0.50]"

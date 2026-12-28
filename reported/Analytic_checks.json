@@ -1,0 +1,50 @@
+{
+  "mask_cases": {
+    "even_cycles_0_to_62": {
+      "root_risk_us": 37.61853420933028,
+      "max_trace_update_error_us2": 3.728928277269006e-11
+    },
+    "first_32": {
+      "root_risk_us": 42.66103375699389,
+      "max_trace_update_error_us2": 4.001776687800884e-11
+    },
+    "last_32": {
+      "root_risk_us": 39.131877585755944,
+      "max_trace_update_error_us2": 4.774847184307873e-11
+    },
+    "first_and_last_16": {
+      "root_risk_us": 37.023254148914056,
+      "max_trace_update_error_us2": 3.205968823749572e-11
+    }
+  },
+  "cost": {
+    "condition": {
+      "kernels": 32000,
+      "qkvo": 36864,
+      "attention": 98304,
+      "radial": 2304,
+      "gate": 384
+    },
+    "per_draw_step": {
+      "time_mlp": 2048,
+      "input": 58368,
+      "enc_dec": 197632,
+      "down": 49152,
+      "mid_cond": 13056,
+      "mid": 111360,
+      "up": 49152,
+      "merge": 32768,
+      "out": 6144
+    },
+    "per_window": 83318656,
+    "per_step": 519680,
+    "condition_once": 169856,
+    "fp32_weight_bytes": 68552
+  },
+  "excess": {
+    "10": 1356.4348631246162,
+    "30": 1317.8537233092663,
+    "50": 1363.584132500497,
+    "70": 1483.4156648066207
+  }
+}
